@@ -1,0 +1,14 @@
+[2026-12-10 18:55:54] local.ERROR: class@anonymous::loadConfig(): Return value must be of type ?PHPUnit\TextUI\XmlConfiguration\LoadedFromFileConfiguration, PHPUnit\TextUI\XmlConfiguration\Configuration returned {"exception":"[object] (TypeError(code: 0): class@anonymous::loadConfig(): Return value must be of type ?PHPUnit\\TextUI\\XmlConfiguration\\LoadedFromFileConfiguration, PHPUnit\\TextUI\\XmlConfiguration\\Configuration returned at /Users/bgsprtm/Herd/walkot-farm/storage/framework/lsp-fd44535b1dfd2b0d.php:166)
+[stacktrace]
+#0 /Users/bgsprtm/Herd/walkot-farm/storage/framework/lsp-fd44535b1dfd2b0d.php(128): class@anonymous->loadConfig()
+#1 /Users/bgsprtm/Herd/walkot-farm/storage/framework/lsp-fd44535b1dfd2b0d.php(75): class@anonymous->getTestSuites()
+#2 /Users/bgsprtm/Herd/walkot-farm/storage/framework/lsp-fd44535b1dfd2b0d.php(294): class@anonymous->all()
+#3 {main}
+"} 
+[2026-12-10 19:03:00] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Users/bgsprtm/Herd/walkot-farm/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Users/bgsprtm/Herd/walkot-farm/storage/framework/lsp-0ac4179436150729.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Users/bgsprtm/Herd/walkot-farm/storage/framework/lsp-0ac4179436150729.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Users/bgsprtm/Herd/walkot-farm/storage/framework/lsp-0ac4179436150729.php(433): class@anonymous->all()
+#3 {main}
+"} 
