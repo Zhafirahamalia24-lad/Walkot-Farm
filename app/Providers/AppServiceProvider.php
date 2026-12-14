@@ -28,9 +28,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot()
     {
-        $footer['berita'] = $this->get_latest_berita('walkot farm');
-        $footer['tanaman'] = TanamanDetail::inRandomOrder()->limit(8)->get();
-        View::share('footer', $footer ?? null);
+        // $footer['berita'] = $this->get_latest_berita('walkot farm');
+        // $footer['tanaman'] = TanamanDetail::inRandomOrder()->limit(8)->get();
+        // View::share('footer', $footer ?? null);
        
     }
 }
