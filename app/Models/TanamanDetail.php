@@ -11,6 +11,10 @@ class TanamanDetail extends Model
 
     public function kategori()
     {
-        return $this->belongsTo(TanamanKategori::class, 'id_kategori');
+        return $this->belongsTo(
+            TanamanKategori::class,
+            'id_kategori',
+            'id_kategori'
+        );
     }
 }

@@ -40,4 +40,4 @@
         <?php endif; ?>
     </div>
     <?php endif; ?>
-</section><?php /**PATH /Users/bgsprtm/Herd/walkot-farm/resources/views/front/paging.blade.php ENDPATH**/ ?>
+</section><?php /**PATH C:\laragon\www\Walkot-farm\resources\views/front/paging.blade.php ENDPATH**/ ?>

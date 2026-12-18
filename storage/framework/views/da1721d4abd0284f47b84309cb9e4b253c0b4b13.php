@@ -11,4 +11,4 @@
     </div>
 </div>
 </section>
-<!--Why Ecova + Facts End--> <?php /**PATH /Users/bgsprtm/Herd/walkot-farm/resources/views/front/home/quick.blade.php ENDPATH**/ ?>
+<!--Why Ecova + Facts End--> <?php /**PATH C:\laragon\www\Walkot-farm\resources\views/front/home/quick.blade.php ENDPATH**/ ?>

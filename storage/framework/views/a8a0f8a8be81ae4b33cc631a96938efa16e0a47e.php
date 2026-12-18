@@ -18,4 +18,4 @@
             </ul>
         </div>
     </nav>
-</header><?php /**PATH /Users/bgsprtm/Herd/walkot-farm/resources/views/front/header.blade.php ENDPATH**/ ?>
+</header><?php /**PATH C:\laragon\www\Walkot-farm\resources\views/front/header.blade.php ENDPATH**/ ?>

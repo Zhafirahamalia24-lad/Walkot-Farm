@@ -49,4 +49,4 @@
         </script>
         <?php $__env->stopPush(); ?>
     </div>
-</section><?php /**PATH /Users/bgsprtm/Herd/walkot-farm/resources/views/front/home/tanaman.blade.php ENDPATH**/ ?>
+</section><?php /**PATH C:\laragon\www\Walkot-farm\resources\views/front/home/tanaman.blade.php ENDPATH**/ ?>

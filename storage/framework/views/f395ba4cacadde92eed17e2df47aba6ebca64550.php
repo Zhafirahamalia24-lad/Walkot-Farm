@@ -5,4 +5,4 @@
 </div>
 </section>
 <!--Slider End-->
-<?php /**PATH /Users/bgsprtm/Herd/walkot-farm/resources/views/front/home/slider.blade.php ENDPATH**/ ?>
+<?php /**PATH C:\laragon\www\Walkot-farm\resources\views/front/home/slider.blade.php ENDPATH**/ ?>

@@ -12,10 +12,11 @@
             </div>
         </div>
         <div class="row">
-            <?php $__currentLoopData = $footer['berita']; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $index => $kt): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
-            <?php if($index == 4): ?>
-                <?php break; ?>
-            <?php endif; ?>
+            <?php $__empty_1 = true; $__currentLoopData = ($footer['berita'] ?? []); $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $index => $kt): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); $__empty_1 = false; ?>
+
+    <?php if($index == 4): ?>
+        <?php break; ?>
+    <?php endif; ?>
             <div class="col-md-6">
                 <div class="blog-small-post wow zoomIn" data-wow-delay="1.5s">
                     <div class="post-thumb"> 
@@ -39,7 +40,13 @@
                     </div>
                 </div>
             </div>
-            <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?>
+            <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); if ($__empty_1): ?>
+
+    <div class="col-12 text-center">
+        <p>Berita terbaru belum tersedia.</p>
+    </div>
+
+<?php endif; ?>
         </div>
     </div>
-</section><?php /**PATH /Users/bgsprtm/Herd/walkot-farm/resources/views/front/home/news.blade.php ENDPATH**/ ?>
+</section><?php /**PATH C:\laragon\www\Walkot-farm\resources\views/front/home/news.blade.php ENDPATH**/ ?>

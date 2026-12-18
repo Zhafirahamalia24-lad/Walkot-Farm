@@ -31,4 +31,4 @@
 </div>
 </section>
 <!--About Section End-->
-<?php /**PATH /Users/bgsprtm/Herd/walkot-farm/resources/views/front/home/about.blade.php ENDPATH**/ ?>
+<?php /**PATH C:\laragon\www\Walkot-farm\resources\views/front/home/about.blade.php ENDPATH**/ ?>

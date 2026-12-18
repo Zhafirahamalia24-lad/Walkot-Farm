@@ -12,10 +12,11 @@
             </div>
         </div>
         <div class="row">
-            @foreach ($footer['berita'] as $index => $kt)
-            @if($index == 4)
-                @break
-            @endif
+            @forelse (($footer['berita'] ?? []) as $index => $kt)
+
+    @if($index == 4)
+        @break
+    @endif
             <div class="col-md-6">
                 <div class="blog-small-post wow zoomIn" data-wow-delay="1.5s">
                     <div class="post-thumb"> 
@@ -39,7 +40,13 @@
                     </div>
                 </div>
             </div>
-            @endforeach
+            @empty
+
+    <div class="col-12 text-center">
+        <p>Berita terbaru belum tersedia.</p>
+    </div>
+
+@endforelse
         </div>
     </div>
 </section>

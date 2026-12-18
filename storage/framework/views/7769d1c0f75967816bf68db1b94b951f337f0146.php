@@ -6,7 +6,7 @@
       <meta name="description" content="">
       <meta name="author" content="">
       <link rel="icon" href="<?php echo e(asset('images/favicon.png')); ?>">
-      <title>Walkot Farm - Berita</title>
+      <title>Walkot Farm - Home</title>
       <!-- CSS FILES START -->
       <link href="<?php echo e(asset('css/custom.css')); ?>" rel="stylesheet">
       <link href="<?php echo e(asset('css/color.css')); ?>" rel="stylesheet">
@@ -16,19 +16,16 @@
       <link href="<?php echo e(asset('css/prettyPhoto.css')); ?>" rel="stylesheet">
       <link href="<?php echo e(asset('css/all.min.css')); ?>" rel="stylesheet">
       <link href="<?php echo e(asset('css/animate.min.css')); ?>" rel="stylesheet">
-
-      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
       <!-- CSS FILES End -->
    </head>
    <body>
       <div class="wrapper home2">
-      <?php echo $__env->make('front.header', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
-      <?php echo $__env->make('front.paging', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
-         <?php if($page == "list"): ?>
-            <?php echo $__env->make('front.berita.berita_list', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
-         <?php elseif($page == "detail"): ?>
-            <?php echo $__env->make('front.berita.berita_detail', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
-         <?php endif; ?>
+      <?php echo $__env->make('front.home.header', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
+      <?php echo $__env->make('front.home.slider', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
+      <?php echo $__env->make('front.home.about', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
+      <?php echo $__env->make('front.home.tanaman', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
+      <?php echo $__env->make('front.home.quick', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
+      <?php echo $__env->make('front.home.news', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
       <?php echo $__env->make('front.footer', \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
       </div>
       <!--   JS Files Start  -->
@@ -48,4 +45,4 @@
       <?php echo $__env->yieldPushContent('scripts'); ?>
    </body>
 </html>
-<?php /**PATH /Users/bgsprtm/Herd/walkot-farm/resources/views/front/berita/main.blade.php ENDPATH**/ ?>
+<?php /**PATH C:\laragon\www\Walkot-farm\resources\views/front/home/main.blade.php ENDPATH**/ ?>
